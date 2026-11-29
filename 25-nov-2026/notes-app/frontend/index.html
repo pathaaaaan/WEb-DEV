@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9f0f8">
+    <title>Your notes — Pocket Notes</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body class="notes-page">
+    <header class="notes-header">
+      <a class="brand" href="/">Pocket Notes</a>
+      <div class="header-actions">
+        <span id="welcome-message" class="welcome-message"></span>
+        <button id="sign-out" class="text-button" type="button">Sign out</button>
+      </div>
+    </header>
+
+    <main class="notes-main">
+      <section class="notes-intro">
+        <div>
+          <h1>Your notes</h1>
+          <p>Keep the little things you don't want to forget.</p>
+        </div>
+      </section>
+
+      <form id="note-form" class="note-form">
+        <label for="note-title">Title <span class="optional">(optional)</span></label>
+        <input id="note-title" name="title" type="text" maxlength="100" placeholder="A thought to keep">
+        <label for="note-content">Your note</label>
+        <textarea id="note-content" name="content" rows="4" maxlength="5000" placeholder="Write something down..." required></textarea>
+        <div class="form-footer">
+          <p id="note-message" class="form-message" role="status" aria-live="polite"></p>
+          <button class="primary-button" type="submit">Save note</button>
+        </div>
+      </form>
+
+      <section class="saved-notes" aria-labelledby="saved-heading">
+        <h2 id="saved-heading">Saved notes</h2>
+        <div id="notes-list" class="notes-list" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

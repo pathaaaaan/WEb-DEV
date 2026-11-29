@@ -1,0 +1,407 @@
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  color: #172a3a;
+  background: #f5f7fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #172a3a;
+  --muted: #647587;
+  --blue: #2f67cf;
+  --blue-dark: #204fa8;
+  --line: #dce4ec;
+  --paper: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: var(--blue-dark);
+}
+
+:focus-visible {
+  outline: 3px solid #78a7ff;
+  outline-offset: 3px;
+}
+
+.auth-page {
+  background: var(--paper);
+}
+
+.auth-layout {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(360px, 1.1fr);
+}
+
+.auth-aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 6vw, 72px);
+  background: #e9f0f8;
+}
+
+.brand {
+  width: fit-content;
+  color: var(--ink);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.aside-copy {
+  max-width: 370px;
+  padding-bottom: 8vh;
+}
+
+.paper-mark {
+  display: grid;
+  width: 58px;
+  gap: 7px;
+  margin-bottom: 30px;
+  padding: 14px 10px;
+  border: 1px solid #c8d8eb;
+  background: #fff;
+  transform: rotate(-4deg);
+}
+
+.paper-mark span {
+  height: 1px;
+  background: #b7cce5;
+}
+
+.aside-copy h1 {
+  max-width: 340px;
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.6rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1.04;
+}
+
+.aside-copy p,
+.form-intro {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.aside-copy p {
+  margin: 18px 0 0;
+}
+
+.auth-main {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 48px 28px;
+}
+
+.auth-form {
+  width: min(100%, 380px);
+}
+
+.form-kicker {
+  margin: 0 0 12px;
+  color: var(--blue-dark);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.auth-form h2 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.05em;
+}
+
+.form-intro {
+  margin: 10px 0 30px;
+}
+
+.auth-form label,
+.note-form label {
+  display: block;
+  margin: 18px 0 7px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.auth-form input,
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #cbd6e1;
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.auth-form input:focus,
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: var(--blue);
+  outline: 2px solid #d5e4ff;
+}
+
+.field-hint {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.primary-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--blue);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.primary-button:hover {
+  background: var(--blue-dark);
+}
+
+.auth-form > .primary-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.form-message {
+  min-height: 1.4em;
+  margin: 10px 0;
+  color: #a02b2b;
+  font-size: 0.9rem;
+}
+
+.auth-switch {
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.auth-switch a {
+  font-weight: 600;
+}
+
+.notes-page {
+  background: #f5f7fa;
+}
+
+.notes-header {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(24px, calc((100vw - 980px) / 2));
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.welcome-message {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.text-button {
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: var(--blue-dark);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.text-button:hover {
+  text-decoration: underline;
+}
+
+.notes-main {
+  width: min(100% - 40px, 760px);
+  margin: 0 auto;
+  padding: 54px 0 80px;
+}
+
+.notes-intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 2.7rem);
+  letter-spacing: -0.06em;
+}
+
+.notes-intro p {
+  margin: 9px 0 28px;
+  color: var(--muted);
+}
+
+.note-form {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+  background: var(--paper);
+}
+
+.note-form label:first-child {
+  margin-top: 0;
+}
+
+.note-form textarea {
+  min-height: 116px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.optional {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+.form-footer,
+.note-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.form-footer {
+  margin-top: 10px;
+}
+
+.form-footer .form-message {
+  margin: 0;
+}
+
+.saved-notes {
+  margin-top: 42px;
+}
+
+.saved-notes h2 {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+}
+
+.notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 14px;
+}
+
+.note-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.note-card h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1rem;
+}
+
+.note-content {
+  min-height: 2.5em;
+  margin: 12px 0 22px;
+  overflow-wrap: anywhere;
+  color: #364d61;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.note-card-footer {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.delete-button {
+  color: #9f3d37;
+  font-size: 0.82rem;
+}
+
+.empty-message {
+  color: var(--muted);
+}
+
+@media (max-width: 680px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .auth-aside {
+    min-height: 210px;
+    padding: 24px;
+  }
+
+  .aside-copy {
+    padding: 42px 0 0;
+  }
+
+  .paper-mark {
+    display: none;
+  }
+
+  .aside-copy h1 {
+    max-width: 460px;
+    font-size: clamp(2rem, 8vw, 2.8rem);
+  }
+
+  .aside-copy p {
+    margin-top: 10px;
+  }
+
+  .auth-main {
+    align-items: start;
+    padding: 40px 24px;
+  }
+
+  .notes-header {
+    padding: 0 20px;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .notes-main {
+    padding-top: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

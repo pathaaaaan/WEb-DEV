@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9f0f8">
+    <title>Sign in — Pocket Notes</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/auth.js" defer></script>
+  </head>
+  <body class="auth-page">
+    <main class="auth-layout">
+      <aside class="auth-aside">
+        <a class="brand brand-light" href="/">Pocket Notes</a>
+        <div class="aside-copy">
+          <div class="paper-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h1>A place for the thoughts worth keeping.</h1>
+          <p>Make a little room for what’s on your mind.</p>
+        </div>
+      </aside>
+      <section class="auth-main">
+        <form id="signin-form" class="auth-form">
+          <p class="form-kicker">Welcome back</p>
+          <h2>Sign in</h2>
+          <p class="form-intro">Pick up where you left off.</p>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <p id="auth-message" class="form-message" role="alert" aria-live="polite"></p>
+          <button class="primary-button" type="submit">Sign in</button>
+          <p class="auth-switch">New to Pocket Notes? <a href="/signup.html">Create an account</a></p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
